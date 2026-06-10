@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub Copilot with Python | Blog | Rahul Jha</title>
+  <meta name="description" content="Best practices for using GitHub Copilot in Python development, based on Microsoft certification courses.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .blog-post-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    
+    .blog-post-title {
+      font-size: 36px;
+      margin-bottom: 16px;
+      line-height: 1.25;
+    }
+    
+    .blog-post-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    
+    .blog-post-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .blog-post-content h2 {
+      font-size: 22px;
+      margin-top: 40px;
+      margin-bottom: 16px;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    
+    .blog-post-content p {
+      font-size: 15.5px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+    
+    .blog-post-content ul {
+      margin-bottom: 20px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+    
+    .blog-post-content li {
+      margin-bottom: 8px;
+    }
+    
+    .code-block-mock {
+      background: #0d1117;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 20px;
+      font-family: 'Courier New', Courier, monospace;
+      color: #cbd5e1;
+      font-size: 13px;
+      line-height: 1.5;
+      overflow-x: auto;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body data-page="blog">
+
+  <main class="container">
+    <article class="blog-post-content">
+      
+      <!-- HEADER -->
+      <div class="blog-post-header">
+        <span class="badge">AI Tools</span>
+        <h1 class="blog-post-title">Leveraging GitHub Copilot with Python: Best Practices</h1>
+        <div class="blog-post-meta">
+          <span>📅 July 22, 2025</span>
+          <span>✍️ By Rahul Jha</span>
+          <span>⏱️ 4 min read</span>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <p>
+        The introduction of Large Language Models has fundamentally shifted software development. Tools like <strong>GitHub Copilot</strong> have transitioned from basic autocomplete widgets into active pair programmers, suggesting entire classes, routines, and test structures directly in the IDE.
+      </p>
+      <p>
+        However, utilizing AI tools effectively requires developer skill. If used blindly, it can introduce architectural inconsistencies, logical bugs, and security loops. This article summarizes developer best practices for writing Python code alongside Copilot.
+      </p>
+
+      <h2>1. The Context Architecture: Help the Model Help You</h2>
+      <p>
+        GitHub Copilot works by reading the files you have open in your workspace to construct its prompt context. To get high-quality suggestions, follow these structural rules:
+      </p>
+      <ul>
+        <li><strong>Open Related Files:</strong> If you are writing a Django view, keep the corresponding `models.py` and `serializers.py` open in secondary tabs. Copilot will scan these open files to suggest matching attribute fields.</li>
+        <li><strong>Maintain Naming Conventions:</strong> Follow standard naming guidelines (PEP 8 for Python). If your variables are named clearly, Copilot can deduce their logical purposes much more accurately.</li>
+      </ul>
+
+      <h2>2. Prompt Engineering via Scaffolding</h2>
+      <p>
+        Instead of waiting for Copilot to guess what you want, guide the autocomplete engine by scaffolding your classes using comments and docstrings. This approach, known as <strong>comment-driven development</strong>, shapes the suggestion weights:
+      </p>
+
+      <div class="code-block-mock">
+# 1. Define class purpose with a clear docstring
+class DateFilterPipeline:
+    """
+    Ingests a Pandas DataFrame, parses date strings in the 'created' column,
+    filters out records outside the target start and end dates,
+    and returns a cleaned DataFrame.
+    """
+    
+    # 2. Write descriptive method signatures and let Copilot autocomplete the body
+    def filter_by_range(self, df, start_date, end_date):
+        # [Copilot autocompletes from here...]
+      </div>
+
+      <h2>3. Generating Robust Unit Tests</h2>
+      <p>
+        Writing unit tests is one of the most effective use cases for AI programming. Because tests follow predictable assertions, Copilot can generate comprehensive grids of edge cases.
+      </p>
+      <p>
+        To generate a test suite:
+      </p>
+      <ul>
+        <li>Create a test file matching your module (e.g. `test_filters.py`).</li>
+        <li>Open the source file in a split tab to establish the context reference.</li>
+        <li>Write a comment at the top of the test file specifying the testing framework (e.g. `using pytest`) and the scenarios to verify.</li>
+        <li>Allow Copilot to generate test cases for null data, invalid formats, and boundary inputs.</li>
+      </ul>
+
+      <h2>4. Mitigating AI Hallucinations</h2>
+      <p>
+        Large Language Models are probabilistic. They write code that looks syntactically correct, but may fail under specific conditions. As the developer, you must act as the primary code reviewer:
+      </p>
+      <ul>
+        <li><strong>Run Local Linters:</strong> Always verify Copilot output against standard linters (e.g. Flake8, Ruff) and compiler checkers.</li>
+        <li><strong>Inspect API Call Details:</strong> Copilot often suggests older API signatures or library methods that have since been deprecated. Verify imports and arguments against current documentation.</li>
+        <li><strong>Do Not Accept Blindly:</strong> Read every suggested block line-by-line before pressing Tab. Verify that the variables, return types, and logical loops match your expectations.</li>
+      </ul>
+
+      <h2>Conclusion</h2>
+      <p>
+        GitHub Copilot is a powerful force multiplier. By structuring context, framing prompt scaffolds, and reviewing suggestions critically, Python developers can double their velocity while maintaining clean, robust codebases.
+      </p>
+
+      <div style="margin-top: 48px; border-top: 1px solid var(--border-color); padding-top: 24px; display: flex; justify-content: space-between;">
+        <a href="blog-cctv.html" class="btn btn-secondary">← Previous: Road CCTV</a>
+        <a href="blog-data-analytics.html" class="btn btn-primary">Next: GenAI Analytics Article →</a>
+      </div>
+
+    </article>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

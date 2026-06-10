@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#1c2541"/>
+    </linearGradient>
+    <linearGradient id="glow-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00b4d8"/>
+      <stop offset="100%" stop-color="#0077b6"/>
+    </linearGradient>
+    <linearGradient id="skin-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffdbac"/>
+      <stop offset="100%" stop-color="#f1c27d"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="200" cy="200" r="180" fill="url(#bg-grad)" stroke="#203a43" stroke-width="4"/>
+
+  <!-- Code elements floating in background -->
+  <text x="60" y="140" fill="#00b4d8" fill-opacity="0.2" font-family="monospace" font-size="22" font-weight="bold">&lt;code&gt;</text>
+  <text x="270" y="160" fill="#ffb703" fill-opacity="0.2" font-family="monospace" font-size="20" font-weight="bold">import os</text>
+  <text x="70" y="260" fill="#2ec4b6" fill-opacity="0.15" font-family="monospace" font-size="18" font-weight="bold">def init():</text>
+  <text x="260" y="270" fill="#00b4d8" fill-opacity="0.2" font-family="monospace" font-size="24" font-weight="bold">class UI:</text>
+
+  <!-- Python logo symbol floating -->
+  <g transform="translate(180, 20) scale(0.6)" opacity="0.15">
+    <path d="M 36.6 0 C 16.4 0 17.8 8.8 17.8 8.8 L 17.8 18.2 L 37 18.2 L 37 20.9 L 10.2 20.9 C 10.2 20.9 0 22.3 0 42.4 C 0 62.6 8.8 61.2 8.8 61.2 L 15.6 61.2 L 15.6 51.6 C 15.6 40.8 24.4 39.4 24.4 39.4 L 43.8 39.4 C 43.8 39.4 52.6 39.4 52.6 28.6 L 52.6 9.4 C 52.6 9.4 54 0 36.6 0 Z" fill="#00b4d8"/>
+    <path d="M 24.4 73.1 C 44.6 73.1 43.2 64.3 43.2 64.3 L 43.2 54.9 L 24 54.9 L 24 52.2 L 50.8 52.2 C 50.8 52.2 61 50.8 61 30.7 C 61 10.5 52.2 11.9 52.2 11.9 L 45.4 11.9 L 45.4 21.5 C 45.4 32.3 36.6 33.7 36.6 33.7 L 17.2 33.7 C 17.2 33.7 8.4 33.7 8.4 44.5 L 8.4 63.7 C 8.4 63.7 7 73.1 24.4 73.1 Z" fill="#ffb703"/>
+    <circle cx="27" cy="6" r="2.5" fill="#ffffff"/>
+    <circle cx="34" cy="67" r="2.5" fill="#ffffff"/>
+  </g>
+
+  <!-- Avatar body -->
+  <g transform="translate(100, 120)">
+    <!-- Shoulders / Jacket -->
+    <path d="M 10 280 C 10 240, 40 190, 100 190 C 160 190, 190 240, 190 280 Z" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+    <path d="M 60 190 L 100 240 L 140 190 Z" fill="url(#skin-grad)"/>
+    
+    <!-- T-Shirt -->
+    <path d="M 65 198 L 100 242 L 135 198 Z" fill="#0f172a"/>
+    <text x="100" y="228" fill="#00b4d8" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle">Py</text>
+    
+    <!-- Neck -->
+    <rect x="84" y="145" width="32" height="50" rx="4" fill="url(#skin-grad)"/>
+    
+    <!-- Head -->
+    <ellipse cx="100" cy="115" rx="42" ry="46" fill="url(#skin-grad)"/>
+    
+    <!-- Hair -->
+    <path d="M 54 105 C 54 65, 80 55, 100 55 C 120 55, 146 65, 146 105 C 146 105, 150 75, 130 65 C 110 55, 90 55, 70 65 C 50 75, 54 105, 54 105 Z" fill="#090d16"/>
+    <!-- Hair front spikes -->
+    <path d="M 58 90 Q 75 75 85 90 Q 100 70 115 85 Q 130 75 142 90 L 144 75 Q 100 50 56 75 Z" fill="#090d16"/>
+    
+    <!-- Eyeglasses -->
+    <rect x="68" y="100" width="26" height="18" rx="3" fill="none" stroke="#ffb703" stroke-width="2.5"/>
+    <rect x="106" y="100" width="26" height="18" rx="3" fill="none" stroke="#ffb703" stroke-width="2.5"/>
+    <line x1="94" y1="109" x2="106" y2="109" stroke="#ffb703" stroke-width="2.5"/>
+    <line x1="58" y1="109" x2="68" y2="109" stroke="#ffb703" stroke-width="2"/>
+    <line x1="132" y1="109" x2="142" y2="109" stroke="#ffb703" stroke-width="2"/>
+    
+    <!-- Eyes (behind glasses) -->
+    <circle cx="81" cy="109" r="3" fill="#090d16"/>
+    <circle cx="119" cy="109" r="3" fill="#090d16"/>
+    
+    <!-- Eyebrows -->
+    <path d="M 68 93 Q 81 88 94 95" stroke="#090d16" stroke-width="2" fill="none"/>
+    <path d="M 106 95 Q 119 88 132 93" stroke="#090d16" stroke-width="2" fill="none"/>
+    
+    <!-- Smile -->
+    <path d="M 90 138 Q 100 148 110 138" stroke="#090d16" stroke-width="2" stroke-linecap="round" fill="none"/>
+    
+    <!-- Ears -->
+    <circle cx="56" cy="115" r="7" fill="url(#skin-grad)"/>
+    <circle cx="144" cy="115" r="7" fill="url(#skin-grad)"/>
+    
+    <!-- Glowing Headset Mockup (Tech style) -->
+    <path d="M 54 115 C 54 60, 146 60, 146 115" fill="none" stroke="#00b4d8" stroke-width="3" stroke-linecap="round" opacity="0.8" filter="url(#glow)"/>
+    <rect x="48" y="105" width="8" height="20" rx="3" fill="#00b4d8" filter="url(#glow)"/>
+    <rect x="144" y="105" width="8" height="20" rx="3" fill="#00b4d8" filter="url(#glow)"/>
+  </g>
+</svg>

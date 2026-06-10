@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rahul Jha | Python & Web Developer Portfolio</title>
+  <meta name="description" content="Professional developer portfolio of Rahul Jha. Python developer, web developer, and BCA student showcasing automation, data analytics, and full-stack projects.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    /* Homepage Specific Styles */
+    .hero-section {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: center;
+      min-height: 70vh;
+      margin-top: 20px;
+    }
+    
+    .hero-content h2 {
+      font-size: 20px;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    
+    .hero-content h1 {
+      font-size: clamp(36px, 6vw, 56px);
+      margin-bottom: 16px;
+      line-height: 1.15;
+    }
+    
+    .hero-content p {
+      font-size: 18px;
+      color: var(--text-secondary);
+      margin-bottom: 32px;
+      max-width: 600px;
+    }
+    
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+    }
+    
+    .avatar-container {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+    
+    .avatar-container::after {
+      content: '';
+      position: absolute;
+      width: 80%;
+      height: 80%;
+      background: radial-gradient(circle, rgba(var(--accent-rgb), 0.15) 0%, rgba(var(--accent-rgb), 0) 70%);
+      z-index: -1;
+      filter: blur(20px);
+    }
+    
+    /* Interactive Terminal Widget */
+    .terminal-section {
+      margin-top: 48px;
+    }
+    
+    .terminal-window {
+      font-family: 'Courier New', Courier, monospace;
+      background: #0d1117;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      box-shadow: var(--shadow-main);
+      overflow: hidden;
+    }
+    
+    .terminal-header {
+      background: #161b22;
+      padding: 12px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--border-color);
+    }
+    
+    .terminal-buttons {
+      display: flex;
+      gap: 8px;
+    }
+    
+    .terminal-btn {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+    }
+    
+    .terminal-title {
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    
+    .terminal-body {
+      padding: 24px;
+      min-height: 260px;
+      color: #39ff14; /* Matrix Green */
+      font-size: 14px;
+      line-height: 1.6;
+      text-align: left;
+    }
+    
+    .terminal-prompt {
+      color: var(--accent);
+    }
+    
+    .terminal-cursor {
+      display: inline-block;
+      width: 8px;
+      height: 15px;
+      background: #39ff14;
+      margin-left: 4px;
+      animation: blink 0.8s infinite;
+    }
+    
+    /* Stats Grid Dashboard */
+    .dashboard-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+      margin-top: 64px;
+    }
+    
+    .stat-card {
+      text-align: center;
+    }
+    
+    .stat-number {
+      font-family: 'Outfit', sans-serif;
+      font-size: 40px;
+      font-weight: 800;
+      color: var(--accent);
+      margin-bottom: 4px;
+      background: var(--accent-gradient);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    
+    .stat-label {
+      font-size: 14px;
+      color: var(--text-secondary);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    
+    /* Featured Sections */
+    .section-title-wrap {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    
+    .section-subtitle {
+      color: var(--accent);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      font-size: 14px;
+      margin-bottom: 8px;
+      display: block;
+    }
+    
+    .section-title {
+      font-size: 32px;
+      font-weight: 800;
+    }
+    
+    .featured-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+    }
+    
+    .featured-card-content {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    
+    .featured-card-content h3 {
+      font-size: 22px;
+      margin-bottom: 12px;
+    }
+    
+    .featured-card-content p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    
+    .featured-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    
+    @media (max-width: 992px) {
+      .hero-section {
+        grid-template-columns: 1fr;
+        gap: 32px;
+        text-align: center;
+      }
+      
+      .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+      
+      .hero-actions {
+        justify-content: center;
+      }
+      
+      .featured-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body data-page="home">
+
+  <main class="container">
+    
+    <!-- HERO SECTION -->
+    <section class="hero-section">
+      <div class="hero-content">
+        <h2>Python & Web Developer</h2>
+        <h1>Building Smart Tools &amp; Efficient Automations</h1>
+        <p>I am a BCA Student specializing in Python backend systems, workflow automations, and full-stack web applications. Certified by Microsoft and Tata in AI and Data Analytics.</p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">View My Work</a>
+          <a href="contact.html" class="btn btn-secondary">Get In Touch</a>
+        </div>
+      </div>
+      <div class="avatar-container">
+        <img src="assets/images/rahul_jha_avatar.svg" alt="Rahul Jha Avatar" width="350" height="350">
+      </div>
+    </section>
+
+    <!-- INTERACTIVE TERMINAL SECTION -->
+    <section class="terminal-section">
+      <div class="terminal-window">
+        <div class="terminal-header">
+          <div class="terminal-buttons">
+            <span class="terminal-btn" style="background: #ff5f56;"></span>
+            <span class="terminal-btn" style="background: #ffbd2e;"></span>
+            <span class="terminal-btn" style="background: #27c93f;"></span>
+          </div>
+          <div class="terminal-title">rahul@portfolio: ~</div>
+          <div></div>
+        </div>
+        <div class="terminal-body" id="terminal-text">
+          <!-- Typewriter effect will print contents here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK DASHBOARD WIDGETS -->
+    <section class="dashboard-grid">
+      <div class="glass-card stat-card">
+        <div class="stat-number">1</div>
+        <div class="stat-label">Python Internships</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-number">4+</div>
+        <div class="stat-label">Projects Completed</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-number">5+</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+      <div class="glass-card stat-card">
+        <div class="stat-number">6.45 / 7.45</div>
+        <div class="stat-label">BCA GPA</div>
+      </div>
+    </section>
+
+    <!-- FEATURED WORK PREVIEW -->
+    <section style="margin-top: 120px;">
+      <div class="section-title-wrap">
+        <span class="section-subtitle">Showcase</span>
+        <h2 class="section-title">Featured Project Spotlight</h2>
+      </div>
+      
+      <div class="featured-grid">
+        
+        <div class="glass-card highlight">
+          <div class="featured-card-content">
+            <div style="margin-bottom: 16px;">
+              <span class="badge">AI Project</span>
+              <span class="badge badge-gold" style="margin-left: 8px;">Academic Black Book</span>
+            </div>
+            <h3>Dharma Vault: AI Legal Assistant</h3>
+            <p>A comprehensive Indian legal chatbot utilizing RAG to fetch IPC &amp; CrPC precedents, drafting legal documents, and anonymizing user data to safeguard privacy.</p>
+            <div class="featured-tags">
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">React.js</span>
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">Django REST</span>
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">MongoDB</span>
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">Gemini 2.0</span>
+            </div>
+            <a href="project-dharma-vault.html" class="btn btn-secondary" style="margin-top: auto;">Read Case Study</a>
+          </div>
+        </div>
+
+        <div class="glass-card">
+          <div class="featured-card-content">
+            <div style="margin-bottom: 16px;">
+              <span class="badge">Computer Vision</span>
+              <span class="badge badge-gold" style="margin-left: 8px;">Concept Paper</span>
+            </div>
+            <h3>AI Road CCTV System</h3>
+            <p>Concept proposal utilizing traffic CCTV feeds to automatically capture helmet violations, wrong-side riding, and spitting on Indian roads, calculating fines in real-time.</p>
+            <div class="featured-tags">
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">Python</span>
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">YOLOv8</span>
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">OpenCV</span>
+              <span class="badge" style="background:rgba(255,255,255,0.05); color:var(--text-secondary); border:none;">Tesseract OCR</span>
+            </div>
+            <a href="project-cctv.html" class="btn btn-secondary" style="margin-top: auto;">Read Proposal</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Script for Typewriter Terminal Animation -->
+  <script>
+    const terminalText = document.getElementById("terminal-text");
+    
+    const terminalData = [
+      { cmd: "whoami", output: "rahul_jha\nRole: Python Developer & BCA Student\nFocus: Automations, Web Applications, Data Analytics" },
+      { cmd: "cat skills.txt", output: "Languages: Python (Advanced), SQL, HTML5, CSS3\nFrameworks: Django, Pandas, BeautifulSoup\nConcepts: OOP, Data Structures, Git/GitHub" },
+      { cmd: "python run_internship.py", output: "Executing task automation at Elevate Labs...\n- Script successfully resolved 5+ manual office workflows.\n- Total manual processing overhead reduced by ~40%.\n- Task status: [SUCCESS]" }
+    ];
+
+    let currentItem = 0;
+    
+    function typeCommand(itemIndex, charIndex) {
+      if (itemIndex >= terminalData.length) {
+        // Restart after short delay
+        setTimeout(() => {
+          terminalText.innerHTML = "";
+          currentItem = 0;
+          typeCommand(0, 0);
+        }, 10000);
+        return;
+      }
+
+      const item = terminalData[itemIndex];
+      
+      if (charIndex === 0) {
+        const line = document.createElement("div");
+        line.innerHTML = `<span class="terminal-prompt">rahul@portfolio:~$</span> <span class="cmd-text"></span><span class="terminal-cursor"></span>`;
+        terminalText.appendChild(line);
+      }
+
+      const cmdLines = terminalText.getElementsByClassName("cmd-text");
+      const currentCmdSpan = cmdLines[cmdLines.length - 1];
+      
+      if (charIndex < item.cmd.length) {
+        currentCmdSpan.textContent += item.cmd[charIndex];
+        setTimeout(() => typeCommand(itemIndex, charIndex + 1), 70);
+      } else {
+        // Remove cursor from command line
+        const cursors = terminalText.getElementsByClassName("terminal-cursor");
+        if (cursors.length > 0) {
+          cursors[cursors.length - 1].remove();
+        }
+        
+        // Print output
+        const outputPre = document.createElement("pre");
+        outputPre.style.whiteSpace = "pre-wrap";
+        outputPre.style.color = "var(--text-secondary)";
+        outputPre.style.marginTop = "4px";
+        outputPre.style.marginBottom = "12px";
+        outputPre.textContent = item.output;
+        terminalText.appendChild(outputPre);
+        
+        // Scroll terminal to bottom
+        terminalText.scrollTop = terminalText.scrollHeight;
+        
+        // Go to next command
+        setTimeout(() => {
+          currentItem++;
+          typeCommand(currentItem, 0);
+        }, 1200);
+      }
+    }
+
+    // Start terminal typewriter
+    setTimeout(() => typeCommand(0, 0), 1000);
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

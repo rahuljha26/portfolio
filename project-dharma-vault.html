@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dharma Vault: AI Legal Assistant | Case Study</title>
+  <meta name="description" content="Technical case study of Dharma Vault, a full-stack AI legal assistant utilizing Django REST, React, MongoDB, and Gemini LLM.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .case-study-hero {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    
+    .case-study-title {
+      font-size: 38px;
+      margin-bottom: 16px;
+    }
+    
+    .case-study-banner {
+      width: 100%;
+      max-height: 400px;
+      object-fit: contain;
+      border-radius: 12px;
+      border: 1px solid var(--border-color);
+      margin: 24px 0;
+      background: #0d1117;
+    }
+    
+    .meta-box-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+    
+    .meta-card {
+      padding: 16px;
+      text-align: center;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+    }
+    
+    .meta-label {
+      font-size: 11px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    
+    .meta-val {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    
+    /* Document Layout styles */
+    .section-content h2 {
+      font-size: 24px;
+      margin-top: 48px;
+      margin-bottom: 16px;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    
+    .section-content h3 {
+      font-size: 18px;
+      margin-top: 32px;
+      margin-bottom: 12px;
+      color: var(--accent-light);
+    }
+    
+    .section-content p {
+      font-size: 15.5px;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+    
+    .tech-pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 16px 0;
+    }
+    
+    .code-block-mock {
+      background: #0d1117;
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      padding: 20px;
+      font-family: 'Courier New', Courier, monospace;
+      color: #cbd5e1;
+      font-size: 13px;
+      line-height: 1.5;
+      overflow-x: auto;
+      margin: 20px 0;
+    }
+    
+    /* Table styling */
+    .table-container {
+      overflow-x: auto;
+      margin: 24px 0;
+    }
+    
+    .data-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    
+    .data-table th {
+      background: var(--bg-tertiary);
+      color: var(--text-primary);
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 2px solid var(--border-color);
+    }
+    
+    .data-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border-color);
+      color: var(--text-secondary);
+    }
+
+    .data-table tr:hover td {
+      background: rgba(var(--accent-rgb), 0.03);
+    }
+  </style>
+</head>
+<body data-page="projects">
+
+  <main class="container">
+    <article class="section-content">
+      
+      <!-- HERO -->
+      <div class="case-study-hero">
+        <span class="badge">AI/ML + Full-Stack</span>
+        <h1 class="case-study-title">Dharma Vault: AI Legal Assistant</h1>
+        <p style="color:var(--text-secondary); max-width:700px; margin: 0 auto;">
+          An academic Black Book project report documenting the development of a secure legal assistant application serving the Indian judiciary frameworks.
+        </p>
+      </div>
+
+      <img src="assets/images/dharma_vault_hero.svg" alt="Dharma Vault Technical Graphic" class="case-study-banner">
+
+      <!-- PROJECT META WIDGETS -->
+      <div class="meta-box-grid">
+        <div class="meta-card">
+          <div class="meta-label">Client / Context</div>
+          <div class="meta-val">Academic Project</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Sprints Cycle</div>
+          <div class="meta-val">6 Weeks (Agile)</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">Primary Stack</div>
+          <div class="meta-val">React + Django + MongoDB</div>
+        </div>
+        <div class="meta-card">
+          <div class="meta-label">AI Integration</div>
+          <div class="meta-val">Gemini 2.0 Flash</div>
+        </div>
+      </div>
+
+      <!-- MAIN READABLE CHAPTERS -->
+      <h2>1. Project Overview &amp; Problem Statement</h2>
+      <p>
+        India's judicial system faces a massive bottleneck with over <strong>45 million pending cases</strong>. Standard legal consultation is economically inaccessible to the average citizen (averaging ₹5,000 to ₹15,000 per advice). Furthermore, grassroots populations lack simple tools to understand legal rights, draft standard documents, and check procedural laws.
+      </p>
+      <p>
+        <strong>Dharma Vault</strong> is a full-stack AI-powered Legal Assistant designed to bridge this social justice gap. Built as a multi-tier web application, the system allows citizens to query legal statutes in plain language, receive structured citations based on the Indian Penal Code (IPC) and Code of Criminal Procedure (CrPC), and programmatically generate standard legal documents like NDAs and Affidavits.
+      </p>
+
+      <h2>2. System Architecture</h2>
+      <p>
+        The application is structured into a classic <strong>three-tier system architecture</strong> to separate concerns and ensure maintainability:
+      </p>
+      <ul>
+        <li><strong>Presentation Layer (Frontend):</strong> React.js built with Vite for optimized page bundle loads, communicating via JSON REST interfaces.</li>
+        <li><strong>Application Layer (Backend Server):</strong> Django REST Framework (DRF) implementing serialization controllers, routing endpoints, and managing business operations.</li>
+        <li><strong>Data Layer (Database):</strong> MongoDB Atlas NoSQL cluster storing dynamic user profiles, conversation history transcripts, and document templates.</li>
+      </ul>
+      
+      <h3>Retrieval-Augmented Generation (RAG)</h3>
+      <p>
+        To prevent AI hallucinations, the system uses a local RAG structure. When a user submits a legal query, the Django server queries a vector index of IPC/CrPC sections to fetch relevant legal precedents before packing the prompt context. This ensures that the generated advice is deterministic and grounded in statutory data.
+      </p>
+
+      <h2>3. Database Schema &amp; Entities</h2>
+      <p>
+        MongoDB was chosen for its flexible schema structures. The database maintains three main collections:
+      </p>
+      
+      <div class="table-container">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Collection</th>
+              <th>Key Fields</th>
+              <th>Index Configuration</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>users</strong></td>
+              <td>_id, email, username, password_hash, role, created_at</td>
+              <td>email (Unique Index, Ascending)</td>
+              <td>Saves credential profiles (Advocate / Client / Admin)</td>
+            </tr>
+            <tr>
+              <td><strong>chat_logs</strong></td>
+              <td>_id, user_id, session_id, query, response, created_at</td>
+              <td>Compound Index (user_id, created_at)</td>
+              <td>Maintains query histories for user dashboards</td>
+            </tr>
+            <tr>
+              <td><strong>documents</strong></td>
+              <td>_id, owner_id, doc_type, template_data, file_url, created_at</td>
+              <td>owner_id (Single Index)</td>
+              <td>Tracks programmatically generated NDAs &amp; Affidavits</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>4. Key Code Implementations</h2>
+      <p>
+        Below is a simplified Python service abstraction illustrating how Google Gemini 2.0 Flash is queried by the backend view controllers, enforcing temperature ceilings to guarantee stable, factual answers:
+      </p>
+
+      <div class="code-block-mock">
+# backend/ailegal/services.py
+import google.generativeai as genai
+from django.conf import settings
+
+class GeminiService:
+    @staticmethod
+    def query_legal_assistant(user_prompt, context_documents):
+        # Configure the model API
+        genai.configure(api_key=settings.GEMINI_API_KEY)
+        
+        # Enforce deterministic temperature to avoid legal hallucinations
+        model = genai.GenerativeModel(
+            model_name="gemini-2.0-flash",
+            generation_config={"temperature": 0.1} 
+        )
+        
+        system_instruction = (
+            "You are Dharma Vault, an Indian Legal Assistant. Answer questions based on the "
+            "provided IPC/CrPC context. If the context does not contain the answer, say "
+            "you do not know. Always append a disclaimer: 'Not professional legal advice.'"
+        )
+        
+        full_prompt = f"Context:\n{context_documents}\n\nQuery:\n{user_prompt}"
+        
+        response = model.generate_content(
+            contents=full_prompt,
+            generation_config={"temperature": 0.1}
+        )
+        return response.text
+      </div>
+
+      <h2>5. Security Design &amp; Regulatory Compliance</h2>
+      <p>
+        Given the sensitive nature of legal queries and user information, security is integrated across multiple architectural boundaries:
+      </p>
+      <ul>
+        <li><strong>Data Anonymization:</strong> Personally Identifiable Information (PII) is parsed and stripped from prompts before dispatching requests to external API layers.</li>
+        <li><strong>Session Authentication:</strong> User accounts are secured using JSON Web Tokens (JWT) using short-lived access headers (15 mins) and HTTP-only cookies for refresh scopes.</li>
+        <li><strong>Encryption-at-Rest:</strong> Database files on MongoDB Atlas utilize AES-256 standard encryption keys.</li>
+        <li><strong>API Rate Limiting:</strong> Token bucket limits are deployed at the gateway levels to protect API quotas.</li>
+      </ul>
+
+      <h2>6. Project Timeline &amp; Validation Reports</h2>
+      <p>
+        The project was built over a structured six-week agile roadmap. Sprints yielded incremental deliverables: Sprint 1 (Authentication), Sprint 2 (RAG search and Gemini integration), Sprint 3 (Document Generation via ReportLab), and Sprint 4 (Integration testing and security evaluation). Unit tests achieved 88% test coverage, and validation tests verified API response latency averages of less than 2.8 seconds.
+      </p>
+
+      <div style="margin-top: 48px; display: flex; justify-content: space-between;">
+        <a href="projects.html" class="btn btn-secondary">← Back to Projects</a>
+        <a href="project-cctv.html" class="btn btn-primary">Next Project: Road CCTV →</a>
+      </div>
+
+    </article>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

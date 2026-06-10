@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Archive | Rahul Jha</title>
+  <meta name="description" content="Read Rahul Jha's developer blog covering Python automation, computer vision, GitHub Copilot practices, and GenAI data analytics.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 32px;
+      margin-top: 32px;
+    }
+    
+    .blog-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    
+    .blog-meta-info {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+      display: flex;
+      gap: 16px;
+    }
+    
+    .blog-card-title {
+      font-size: 20px;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+    
+    .blog-card-excerpt {
+      font-size: 14.5px;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+  </style>
+</head>
+<body data-page="blog">
+
+  <main class="container">
+    <section>
+      <div class="section-title-wrap">
+        <span class="section-subtitle">Read Articles</span>
+        <h1 class="section-title">Developer Blog</h1>
+      </div>
+
+      <div class="blog-grid">
+        
+        <!-- BLOG CARD 1: ROAD CCTV -->
+        <div class="glass-card blog-card">
+          <div class="blog-meta-info">
+            <span>📅 June 10, 2026</span>
+            <span>⏱️ 5 Min Read</span>
+          </div>
+          <span class="badge" style="align-self: flex-start; margin-bottom: 12px;">AI &amp; Smart City</span>
+          <h2 class="blog-card-title">AI-Powered Road CCTV: Smart Traffic Enforcement for India</h2>
+          <p class="blog-card-excerpt">
+            An in-depth conceptual analysis of using street cameras, computer vision, OCR license plate reads, and public identity frameworks to automate traffic fine systems.
+          </p>
+          <a href="blog-cctv.html" class="btn btn-secondary" style="margin-top: auto; width: 100%;">Read Article</a>
+        </div>
+
+        <!-- BLOG CARD 2: COPILOT -->
+        <div class="glass-card blog-card">
+          <div class="blog-meta-info">
+            <span>📅 July 22, 2025</span>
+            <span>⏱️ 4 Min Read</span>
+          </div>
+          <span class="badge" style="align-self: flex-start; margin-bottom: 12px;">AI Tools</span>
+          <h2 class="blog-card-title">Leveraging GitHub Copilot with Python: Best Practices</h2>
+          <p class="blog-card-excerpt">
+            Practical insights on integrating Microsoft Copilot into Python programming, optimizing prompts, generating unit tests, and avoiding logical hallucinations.
+          </p>
+          <a href="blog-copilot.html" class="btn btn-secondary" style="margin-top: auto; width: 100%;">Read Article</a>
+        </div>
+
+        <!-- BLOG CARD 3: GENAI ANALYTICS -->
+        <div class="glass-card blog-card">
+          <div class="blog-meta-info">
+            <span>📅 July 15, 2025</span>
+            <span>⏱️ 4 Min Read</span>
+          </div>
+          <span class="badge" style="align-self: flex-start; margin-bottom: 12px;">Data Science</span>
+          <h2 class="blog-card-title">Generative AI in Data Analytics: A Structural Overview</h2>
+          <p class="blog-card-excerpt">
+            Analyzing how Large Language Models are accelerating data cleaning, Excel automation, Pandas querying, and report generation pipelines.
+          </p>
+          <a href="blog-data-analytics.html" class="btn btn-secondary" style="margin-top: auto; width: 100%;">Read Article</a>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

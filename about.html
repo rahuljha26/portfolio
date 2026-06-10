@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Me | Rahul Jha</title>
+  <meta name="description" content="Learn about Rahul Jha, a BCA student, Python developer, and workflow automation enthusiast. Overview of college coursework, goals, and coding values.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .about-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+      align-items: start;
+    }
+    
+    .about-bio h1 {
+      font-size: 40px;
+      margin-bottom: 24px;
+    }
+    
+    .about-bio p {
+      font-size: 16px;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      line-height: 1.8;
+    }
+    
+    .bio-highlight {
+      font-size: 18px !important;
+      color: var(--text-primary) !important;
+      font-weight: 500;
+      border-left: 3px solid var(--accent);
+      padding-left: 16px;
+      margin-bottom: 28px !important;
+    }
+    
+    .profile-sidebar {
+      position: sticky;
+      top: calc(var(--header-height) + 20px);
+    }
+    
+    .info-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-color);
+      padding-bottom: 12px;
+      font-size: 14px;
+    }
+    
+    .info-label {
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+    
+    .info-value {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+    
+    /* Academic Coursework styling */
+    .coursework-section {
+      margin-top: 64px;
+    }
+    
+    .course-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-top: 32px;
+    }
+    
+    .course-card {
+      padding: 24px;
+      border-radius: 12px;
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+    }
+    
+    .course-card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: var(--accent);
+    }
+    
+    .course-card p {
+      font-size: 13.5px;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+
+    .philosophy-quote {
+      margin: 48px 0;
+      padding: 24px;
+      border-radius: 12px;
+      background: rgba(var(--accent-rgb), 0.05);
+      border-left: 4px solid var(--accent);
+      font-style: italic;
+      color: var(--text-primary);
+      font-size: 16px;
+    }
+    
+    @media (max-width: 992px) {
+      .about-layout {
+        grid-template-columns: 1fr;
+        gap: 32px;
+      }
+      
+      .course-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body data-page="about">
+
+  <main class="container">
+    <section>
+      <div class="about-layout">
+        
+        <!-- BIOGRAPHY CONTENT -->
+        <div class="about-bio">
+          <h1>About Me</h1>
+          
+          <p class="bio-highlight">
+            I am a student of Bachelor of Computer Applications (BCA) at Thakur Shyam Narayan Degree College, Mumbai University, with a core focus on building automated data pipelines and scripting with Python.
+          </p>
+          
+          <p>
+            My programming journey began with standard scripting, but it quickly evolved into a passion for automating boring, manual tasks. I enjoy developing clean, reproducible Python scripts that scrape data from the web, clean messy datasets, and manage full-stack web architectures. 
+          </p>
+          
+          <p>
+            During my recent internship at Elevate Labs, I applied these skills to automate manual staff workflows, achieving a 40% reduction in processing overhead. This experience taught me how to write code that aligns directly with operational business objectives.
+          </p>
+          
+          <p>
+            I am also actively exploring artificial intelligence. Having certified in Generative AI Powered Data Analytics by Tata/Forage and Microsoft Copilot use cases, I use AI tools in my daily workflow to write better, more thoroughly tested scripts and documentation. I believe the future of software engineering lies in using intelligent copilots to build robust products rapidly.
+          </p>
+
+          <div class="philosophy-quote">
+            "Software developer efficiency is not about how many lines of code you write; it is about how many tasks you can automate away so that you can focus on building what truly matters."
+          </div>
+          
+          <p>
+            My goal is to secure a challenging internship or junior developer role where I can continue mapping technical skills to real-world impact. In my free time, I write articles on GovTech, automation workflows, and AI integration systems.
+          </p>
+        </div>
+
+        <!-- STICKY PROFILE SIDEBAR -->
+        <div class="profile-sidebar">
+          <div class="glass-card">
+            <h2 style="font-size: 20px; margin-bottom: 24px; text-align: center;">Profile Snapshot</h2>
+            <ul class="info-list">
+              <li class="info-item">
+                <span class="info-label">Name</span>
+                <span class="info-value">Rahul Jha</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Education</span>
+                <span class="info-value">BCA, Expecting July 2027</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">College</span>
+                <span class="info-value">Thakur Shyam Narayan</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">University</span>
+                <span class="info-value">Mumbai University</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Current CGPA</span>
+                <span class="info-value">6.45 / 7.45</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Location</span>
+                <span class="info-value">Virar, Maharashtra, India</span>
+              </li>
+              <li class="info-item">
+                <span class="info-label">Languages</span>
+                <span class="info-value">Hindi, English, Marathi</span>
+              </li>
+            </ul>
+            
+            <div style="margin-top: 32px; display: flex; justify-content: center; gap: 12px;">
+              <a href="contact.html" class="btn btn-primary" style="width: 100%;">Hire Me</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- COURSEWORK & FOCUS AREAS -->
+    <section class="coursework-section">
+      <div class="section-title-wrap">
+        <span class="section-subtitle">Academics</span>
+        <h2 class="section-title">BCA Core Coursework</h2>
+      </div>
+      
+      <div class="course-grid">
+        <div class="course-card">
+          <h3>Data Structures &amp; Algorithms</h3>
+          <p>Analyzing computational complexity, lists, trees, heaps, search optimization patterns, and sorting techniques to write highly performant systems.</p>
+        </div>
+        <div class="course-card">
+          <h3>Database Management Systems (DBMS)</h3>
+          <p>Relational databases, structural SQL queries, indexing optimizations, transaction isolation levels, and document schemas like NoSQL (MongoDB).</p>
+        </div>
+        <div class="course-card">
+          <h3>Object-Oriented Programming (OOP)</h3>
+          <p>Classes, inheritance, polymorphism, encapsulation, and code reuse abstractions in Python and Java environments.</p>
+        </div>
+        <div class="course-card">
+          <h3>Systems Architecture</h3>
+          <p>Understanding processing flows, networking sockets, HTTP request protocols, client-server models, and application interfaces (APIs).</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

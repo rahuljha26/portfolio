@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services Offered | Rahul Jha</title>
+  <meta name="description" content="Explore the technical services offered by Rahul Jha, including Python workflow automation, full-stack web development, and data scraping pipelines.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-top: 32px;
+    }
+    
+    .service-card {
+      display: flex;
+      flex-direction: column;
+      height: 100%;
+    }
+    
+    .service-icon {
+      font-size: 40px;
+      margin-bottom: 20px;
+      color: var(--accent);
+    }
+    
+    .service-title {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+    
+    .service-description {
+      font-size: 14px;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+    
+    .service-deliverables {
+      margin-top: 16px;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--text-secondary);
+    }
+    
+    .service-deliverables li {
+      margin-bottom: 8px;
+    }
+
+    .service-card:hover .service-icon {
+      transform: scale(1.1);
+      transition: transform var(--transition-fast);
+    }
+  </style>
+</head>
+<body data-page="services">
+
+  <main class="container">
+    <section>
+      <div class="section-title-wrap">
+        <span class="section-subtitle">Offerings</span>
+        <h1 class="section-title">Technical Services</h1>
+      </div>
+
+      <div class="services-grid">
+        
+        <!-- SERVICE 1: SCRIPTING & AUTOMATION -->
+        <div class="glass-card service-card">
+          <div class="service-icon">⚡</div>
+          <h2 class="service-title">Python Scripting &amp; Automation</h2>
+          <p class="service-description">
+            Automating boring, repetitive manual processes to boost operational efficiency.
+          </p>
+          <ul class="service-deliverables">
+            <li>Automated CSV/Excel file manipulation pipelines.</li>
+            <li>Folder organizing and file renaming scripts.</li>
+            <li>Batch email sending scripts linked with SMTP.</li>
+            <li>Scheduled background processes and OS triggers.</li>
+          </ul>
+        </div>
+
+        <!-- SERVICE 2: WEB DEVELOPMENT -->
+        <div class="glass-card service-card">
+          <div class="service-icon">🌐</div>
+          <h2 class="service-title">Full-Stack Web Development</h2>
+          <p class="service-description">
+            Building responsive, fast, and secure web applications with robust backend structures.
+          </p>
+          <ul class="service-deliverables">
+            <li>Django MVC project architectures.</li>
+            <li>RESTful APIs designed via Django REST Framework.</li>
+            <li>MongoDB and SQLite database modeling.</li>
+            <li>Modern, interactive HTML5/CSS3 glassmorphic interfaces.</li>
+          </ul>
+        </div>
+
+        <!-- SERVICE 3: WEB SCRAPING -->
+        <div class="glass-card service-card">
+          <div class="service-icon">🕷️</div>
+          <h2 class="service-title">Web Scraping &amp; Data Mining</h2>
+          <p class="service-description">
+            Programmatic collection of information from websites and directories safely.
+          </p>
+          <ul class="service-deliverables">
+            <li>BeautifulSoup and Requests scraping scripts.</li>
+            <li>Authentication and session handling bypass.</li>
+            <li>Data extraction formatted as JSON, CSV, or database rows.</li>
+            <li>Scraping schedulers and rate-limit managers.</li>
+          </ul>
+        </div>
+
+        <!-- SERVICE 4: DATA CLEANING -->
+        <div class="glass-card service-card">
+          <div class="service-icon">📊</div>
+          <h2 class="service-title">Data Cleaning &amp; Analytics</h2>
+          <p class="service-description">
+            Taking raw, unorganized datasets and turning them into clean data with statistics.
+          </p>
+          <ul class="service-deliverables">
+            <li>Pandas cleaning pipelines (resolving nulls, duplicates).</li>
+            <li>Generating automated summary statistics reports.</li>
+            <li>Data transformation workflows.</li>
+            <li>Programmatic PDF summary exports via Python.</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- INQUIRY CTA SECTION -->
+    <section class="glass-card highlight" style="text-align: center; margin-top: 64px; padding: 48px;">
+      <h2 style="font-size: 28px; margin-bottom: 16px;">Have a custom project idea?</h2>
+      <p style="max-width: 600px; margin: 0 auto 24px; color: var(--text-secondary);">
+        If you need a specific tool, custom script, or full-stack portal that doesn't fit standard categories, let's discuss details and map out an implementation plan.
+      </p>
+      <a href="contact.html" class="btn btn-primary">Start a Conversation</a>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

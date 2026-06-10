@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generative AI in Data Analytics | Blog | Rahul Jha</title>
+  <meta name="description" content="A structural overview of Generative AI's impact on data cleaning, pipeline scripting, and analytics reporting.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .blog-post-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+    
+    .blog-post-title {
+      font-size: 36px;
+      margin-bottom: 16px;
+      line-height: 1.25;
+    }
+    
+    .blog-post-meta {
+      font-size: 13px;
+      color: var(--text-muted);
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    
+    .blog-post-content {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    
+    .blog-post-content h2 {
+      font-size: 22px;
+      margin-top: 40px;
+      margin-bottom: 16px;
+      border-left: 4px solid var(--accent);
+      padding-left: 12px;
+    }
+    
+    .blog-post-content p {
+      font-size: 15.5px;
+      line-height: 1.8;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+    
+    .blog-post-content ul {
+      margin-bottom: 20px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+    
+    .blog-post-content li {
+      margin-bottom: 8px;
+    }
+  </style>
+</head>
+<body data-page="blog">
+
+  <main class="container">
+    <article class="blog-post-content">
+      
+      <!-- HEADER -->
+      <div class="blog-post-header">
+        <span class="badge">Data Science</span>
+        <h1 class="blog-post-title">Generative AI in Data Analytics: A Structural Overview</h1>
+        <div class="blog-post-meta">
+          <span>📅 July 15, 2025</span>
+          <span>✍️ By Rahul Jha</span>
+          <span>⏱️ 4 min read</span>
+        </div>
+      </div>
+
+      <!-- CONTENT -->
+      <p>
+        Data analytics has evolved from manual cell computations in spreadsheets to automated program routines. The emergence of **Generative AI** represents another major shift: analysts can now use Large Language Models (LLMs) to automate ingestion, clean noisy rows, and draft data explanations in seconds.
+      </p>
+      <p>
+        Based on insights from my Tata/Forage training, this article explores how GenAI models are transforming typical data analytics workflows.
+      </p>
+
+      <h2>1. In-Memory Data Cleaning Automation</h2>
+      <p>
+        Data cleaning consumes up to 80% of an analyst's time. Writing manual routines to handle missing numbers, parse messy strings, and drop duplicates is repetitive.
+      </p>
+      <p>
+        GenAI models can write Pandas data cleaning code directly from high-level instructions. For instance, prompting a model to "write a function to handle outlier rows in my transaction column using the IQR method" yields complete, structured cleaning code. This automates the writing of boilerplate cleaning scripts.
+      </p>
+
+      <h2>2. Translation: Natural Language to SQL and Code</h2>
+      <p>
+        Another major impact of GenAI is translating business queries directly into technical code. This simplifies data access:
+      </p>
+      <ul>
+        <li><strong>Automated SQL Generation:</strong> LLMs can read a database schema and generate complex SQL queries based on simple English requests (e.g., "Find the top 5 customers by sales volume in Q2").</li>
+        <li><strong>Python Pipeline Scaffolding:</strong> Models can outline complex statistical analysis workflows, suggesting appropriate libraries (SciPy, Statsmodels) and rendering visualization codes (Matplotlib, Seaborn).</li>
+      </ul>
+
+      <h2>3. Programmatic Report Generation</h2>
+      <p>
+        After the data has been cleaned and analyzed, presenting the findings to business stakeholders is critical. GenAI excels at summarizing complex analytical outputs into plain English:
+      </p>
+      <ul>
+        <li><strong>Factual Explanations:</strong> AI can analyze clean data tables to draft summary paragraphs explaining key trends, averages, and variances.</li>
+        <li><strong>Dynamic PDF/Email Reports:</strong> Analysts can write Python scripts that feed analytical figures into LLMs to generate weekly summary emails or structured PDFs automatically.</li>
+      </ul>
+
+      <h2>4. The Human Analyst in the Loop</h2>
+      <p>
+        Despite these automated capabilities, the human analyst remains the key component of the pipeline. AI models lack business context, have no real understanding of market details, and can make logical errors when reading mathematical anomalies.
+      </p>
+      <p>
+        The analyst's role is shifting from **writing code** to **architecting pipelines and verifying results**. Focus areas are shifting toward formulating analytical questions, reviewing AI outputs, and mapping data insights to business decisions.
+      </p>
+
+      <h2>Conclusion</h2>
+      <p>
+        Generative AI is a powerful assistant in the analytics pipeline. By automating data cleaning routines, generating SQL query structures, and drafting report text, GenAI allows analysts to focus on what matters most: interpreting findings and guiding business strategy.
+      </p>
+
+      <div style="margin-top: 48px; border-top: 1px solid var(--border-color); padding-top: 24px; display: flex; justify-content: space-between;">
+        <a href="blog-copilot.html" class="btn btn-secondary">← Previous: GitHub Copilot</a>
+        <a href="blog.html" class="btn btn-primary">Back to Blog Index →</a>
+      </div>
+
+    </article>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

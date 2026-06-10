@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills &amp; Expertise | Rahul Jha</title>
+  <meta name="description" content="Explore Rahul Jha's technical skill set, including Python, Django, database query structures, data scraping, and automation.">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <style>
+    .skills-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      margin-top: 32px;
+    }
+    
+    .skills-category-card h3 {
+      font-size: 20px;
+      border-bottom: 2px solid var(--border-color);
+      padding-bottom: 12px;
+      margin-bottom: 24px;
+      color: var(--accent);
+    }
+    
+    .skill-bar-item {
+      margin-bottom: 24px;
+    }
+    
+    .skill-info {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    
+    .skill-name {
+      color: var(--text-primary);
+    }
+    
+    .skill-percentage {
+      color: var(--accent);
+    }
+    
+    .skill-bar-bg {
+      width: 100%;
+      height: 8px;
+      background: var(--bg-tertiary);
+      border-radius: 4px;
+      overflow: hidden;
+    }
+    
+    .skill-bar-fill {
+      height: 100%;
+      background: var(--accent-gradient);
+      border-radius: 4px;
+      width: 0;
+      transition: width 1.2s cubic-bezier(0.1, 0.8, 0.2, 1);
+    }
+    
+    /* Concept grids styling */
+    .concepts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+    
+    .concept-tag-card {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-color);
+      border-radius: 10px;
+      padding: 16px;
+      text-align: center;
+      transition: transform var(--transition-fast), border-color var(--transition-fast);
+    }
+    
+    .concept-tag-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+    }
+    
+    .concept-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+  </style>
+</head>
+<body data-page="skills">
+
+  <main class="container">
+    <section>
+      <div class="section-title-wrap">
+        <span class="section-subtitle">Proficiencies</span>
+        <h1 class="section-title">Skills &amp; Expertise</h1>
+      </div>
+
+      <div class="skills-layout">
+        
+        <!-- CATEGORY 1: LANGUAGES -->
+        <div class="glass-card skills-category-card">
+          <h3>Programming Languages</h3>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">Python (Advanced)</span>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="90%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">SQL (Queries &amp; Schema Design)</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="80%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">HTML5</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="85%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">CSS3</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="75%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CATEGORY 2: FRAMEWORKS & LIBRARIES -->
+        <div class="glass-card skills-category-card">
+          <h3>Frameworks &amp; Libraries</h3>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">Django Web Framework</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="85%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">Pandas (Data Analytics)</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="80%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">BeautifulSoup (Web Scraping)</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="85%"></div>
+            </div>
+          </div>
+          
+          <div class="skill-bar-item">
+            <div class="skill-info">
+              <span class="skill-name">Requests &amp; APIs</span>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="skill-bar-bg">
+              <div class="skill-bar-fill" data-width="90%"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CORE CONCEPTS & PRACTICES -->
+    <section style="margin-top: 64px;">
+      <div class="section-title-wrap">
+        <span class="section-subtitle">Methodologies</span>
+        <h2 class="section-title">Core Concepts &amp; Dev Tools</h2>
+      </div>
+
+      <div class="glass-card">
+        <h3 style="font-size: 18px; margin-bottom: 20px; color: var(--accent);">Key Dev Tools &amp; Methodologies</h3>
+        <div class="concepts-grid">
+          <div class="concept-tag-card">
+            <div class="concept-title">Git &amp; GitHub</div>
+          </div>
+          <div class="concept-tag-card">
+            <div class="concept-title">Object-Oriented Programming</div>
+          </div>
+          <div class="concept-tag-card">
+            <div class="concept-title">MVC Architecture</div>
+          </div>
+          <div class="concept-tag-card">
+            <div class="concept-title">Data Structures</div>
+          </div>
+          <div class="concept-tag-card">
+            <div class="concept-title">Microsoft AI &amp; Copilot</div>
+          </div>
+          <div class="concept-tag-card">
+            <div class="concept-title">Web Scraping Pipelines</div>
+          </div>
+          <div class="concept-tag-card">
+            <div class="concept-title">CSV/Data Processing</div>
+          </div>
+          <div class="concept-tag-card">
+            <div class="concept-title">UI/UX Design Fundamentals</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Script to trigger skill bar fill animation on load -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      setTimeout(() => {
+        const fills = document.querySelectorAll(".skill-bar-fill");
+        fills.forEach(fill => {
+          const w = fill.getAttribute("data-width");
+          fill.style.width = w;
+        });
+      }, 300);
+    });
+  </script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
